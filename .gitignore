@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Salio - Datasets and generated files
+data/
+storage/
+
+# Salio - Trained PyTorch models
+*.pt
+*.pth
